@@ -1,0 +1,164 @@
+\documentclass[11pt, a4paper]{article}
+
+% --- PACKAGES & SETUP
+\usepackage[french]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper, margin=2.2cm, headheight=14.5pt]{geometry}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{xurl}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+
+% --- Global Config
+\onehalfspacing
+\setlist[itemize]{itemsep=0.4em, topsep=0.4em}
+
+% --- HEADER & FOOTER Config
+\fancyhf{}
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+
+\lfoot{\textcolor{gray}{Fascicule de Projet — Évaluation Finale IHM (Semestre S5)}}
+\rfoot{\textcolor{gray}{Page \thepage\ sur \pageref{LastPage}}}
+\renewcommand{\footrulewidth}{0.4pt}
+\renewcommand{\footrule}{\color{gray}\hrule width\headwidth height\footrulewidth\vskip-\footrulewidth}
+
+\usepackage{lastpage}
+
+% Configure the links
+\hypersetup{
+	colorlinks=true,
+	linkcolor=black,
+	filecolor=magenta,
+	urlcolor=blue,
+	citecolor=blue,
+	pdftitle={Fiche de cadrage et contribution individuelle - IHM S5},
+}
+
+\begin{document}
+
+\pagestyle{fancy}
+\thispagestyle{fancy}
+
+% --- HEADER / LOGO BLOCK ---
+\noindent
+\begin{minipage}[c]{0.35\textwidth}
+	\includegraphics[height=12mm]{logo.pdf}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.55\textwidth}
+	\textbf{FASCICULE DE PROJET — ÉVALUATION FINALE}\\
+	{\small Interface Homme-Machine | Cycle ingénieur. Semestre S5}
+\end{minipage}
+
+\vspace{4mm}
+\hrule height 1pt
+\vspace{5mm}
+
+% --- DOCUMENT TITLE & INTRO ---
+\begin{center}
+	{\Large \textbf{Fiche de cadrage et contribution individuelle}}
+\end{center}
+
+\vspace{2mm}
+\noindent
+Compléter les informations du groupe, puis dupliquer la partie individuelle pour chaque membre dans le dossier final. Les preuves détaillées restent dans l'archive ; cette page sert d'index.
+
+\vspace{5mm}
+
+% --- SECTION 1: INFORMATIONS DU GROUPE ---
+\section*{Informations générales du groupe}
+\renewcommand{\arraystretch}{1.8}
+\noindent
+\begin{tabularx}{\textwidth}{|>{\bfseries\raggedright\arraybackslash}p{0.38\textwidth}|X|}
+	\hline
+	Groupe, membres, titre du projet et version finale & 
+	\textbf{Groupe :} Groupe 5 \newline
+	\textbf{Membres :} Ayoub Benhammou, El Moubarhine Meryem \newline
+	\textbf{Titre du projet :} HestimKnowledge \newline
+	\textbf{Version finale :} V3 \\
+	\hline
+	Besoin prioritaire, profils concernés et tâches T1-T3 & 
+	\textbf{Besoin prioritaire :} Emprunter des livres de la bibliothèque d'HESTIM via une solution mobile. \newline
+	\textbf{Profils concernés :} Étudiants et usagers de la bibliothèque d'HESTIM. \newline
+	\textbf{Tâches :}
+	\begin{itemize}[leftmargin=*, nosep, topsep=2pt]
+		\item \textbf{T1 :} Authentification
+		\item \textbf{T2 :} Emprunt d'un livre
+		\item \textbf{T3 :} Emprunter, puis annuler et ré-emprunter
+	\end{itemize} \\
+	\hline
+	Lien de test V3 et références du dossier / de l'archive & 
+	\url{https://app.quant-ux.com/\#/test.html?h=a2aa10aZvP2XZBzvD4MgNZ2o1IZMOB7iReTstJ7LsXj8t9WyokuPLfiDaw9a} \\
+	\hline
+\end{tabularx}
+
+\vspace{6mm}
+
+% --- SECTION 2: PARTIE INDIVIDUELLE ---
+\section*{Partie individuelle \textnormal{\normalsize\textit{(une fiche par membre)}}}
+
+\renewcommand{\arraystretch}{1.7}
+\noindent
+\begin{tabularx}{\textwidth}{|>{\bfseries\raggedright\arraybackslash}p{0.38\textwidth}|X|}
+	\hline
+	Nom du membre et rôle réellement tenu & 
+	\textbf{Nom :} Ayoub Benhammou \newline
+	\textbf{Rôle :} Développement des scripts d'interaction (logique Quant-UX) et co-conception de l'interface (UI/UX). \\
+	\hline
+\end{tabularx}
+
+\vspace{4mm}
+
+\renewcommand{\arraystretch}{1.8}
+\noindent
+\begin{tabularx}{\textwidth}{|>{\hsize=1.2\hsize}X|>{\hsize=0.8\hsize}X|>{\hsize=1.0\hsize}X|}
+	\hline
+	\textbf{Action réalisée} & \textbf{Version / jalon} & \textbf{Preuve et résultat} \\
+	\hline
+	Conception du logo sur Figma et importation dans l'application ; création de la page d'authentification (avec script associé) et de la page de détails d'un livre (statique). & V0 (Version initiale) & Identité visuelle intégrée ; écran de connexion fonctionnel et maquette de fiche livre validée. \\
+	\hline
+	Ajout de la logique d'emprunt, de la navigation (routage) entre les écrans et création de la page d'historique avec gestion du changement d'état (vide $\rightarrow$ emprunté). & V1 & Parcours complet d'emprunt opérationnel et mise à jour dynamique de l'état dans l'historique. \\
+	\hline
+	Implémentation de l'annulation d'un emprunt et de la possibilité de ré-emprunter le livre depuis l'historique. & V2 & Cycle complet d'emprunt, annulation et ré-emprunt fonctionnel et vérifié. \\
+	\hline
+	Ajout de la possibilité d'annuler/retirer un livre emprunté directement depuis la page de détails du livre. & V3 (Version finale) & Parcours utilisateur fluidifié avec gestion de l'annulation directement depuis la fiche du livre. \\
+	\hline
+\end{tabularx}
+
+\vspace{4mm}
+
+\renewcommand{\arraystretch}{1.8}
+\noindent
+\begin{tabularx}{\textwidth}{|>{\bfseries\raggedright\arraybackslash}p{0.38\textwidth}|X|}
+	\hline
+	Une décision que je sais justifier et démontrer & 
+	\textbf{Absence d'écran de création de compte (inscription) :} Les étudiants étant déjà inscrits auprès de l'administration d'HESTIM, ils disposent d'identifiants institutionnels préexistants. Il est donc plus logique et sécurisé de restreindre l'accès uniquement aux étudiants d'HESTIM via une authentification directe, tout en allégeant le parcours utilisateur. \\
+	\hline
+	Travail collectif, aides reçues et limites restant à vérifier & 
+	\textbf{Travail collectif et aides reçues :} Collaboration sur le design avec ma binôme (El Moubarhine Meryem). Tests utilisateurs réalisés avec l'aide de \textbf{Compaoré Yasmine}, \textbf{Youssef Chafik} et de mon frère, ce qui a permis d'identifier et de corriger plusieurs erreurs d'ergonomie et de navigation. \newline
+	\textbf{Limites de l'outil (Quant-UX) :} Étant habitué à Figma, la prise en main de Quant-UX a été ralentie par le manque de fonctionnalités avancées de la plateforme (encore en développement). Le moteur de script ne permet pas l'insertion dynamique de contenu ni la génération de pages à la volée, ce qui a contraint à simplifier plusieurs idées :
+	\begin{itemize}[leftmargin=*, nosep, topsep=2pt]
+		\item Chaque couverture de livre devrait idéalement ouvrir sa propre fiche détaillée dynamique.
+		\item Chaque catégorie devrait afficher dynamiquement l'ensemble des livres associés.
+		\item La barre de recherche devrait être interactive avec filtrage en temps réel.
+		\item L'historique devrait pouvoir lister dynamiquement tous les livres empruntés simultanément.
+	\end{itemize} \\
+	\hline
+	Équipe(s) pour laquelle/lesquelles j'ai testé ; tâche, version et date & 
+	\textbf{Équipe testée :} Équipe de \textbf{Youssef Chafik} (Projet : application de réservation d'un terrain de football pour un créneau donné). \newline
+	\textbf{Tâche testée :} Réservation d'un match de football. \newline
+	\textbf{Version et date :} V0 — le 12/12/2026. \\
+	\hline
+\end{tabularx}
+\vspace{5mm}
+
+\end{document}
